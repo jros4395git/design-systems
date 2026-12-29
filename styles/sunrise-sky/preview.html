@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunrise sky</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../shared/preview.css">
+<link rel="stylesheet" href="tokens.css">
+<style>
+body{position:relative}
+.sky{position:absolute;inset:0 0 auto;height:830px;background:var(--sunrise);overflow:hidden}
+.sky svg{position:absolute;fill:none;stroke:#fff;stroke-width:1.4;opacity:.6}
+.c1{left:5%;top:190px;width:210px}.c2{right:11%;top:120px;width:160px}.c3{right:3%;top:470px;width:130px}
+.wrap{max-width:1376px;padding-top:0;gap:0}
+nav{min-height:72px}nav a,nav a[aria-current]{color:var(--foreground);font-weight:500;font-size:14px}
+.brand{font-weight:600;letter-spacing:-.03em}
+.btn{font-weight:500;letter-spacing:-.01em;min-height:48px;padding:0 24px;border:0;background:var(--button-face);transition:scale var(--duration) var(--ease),filter var(--duration) var(--ease)}
+.btn:hover{filter:brightness(1.06)}.btn:active{scale:.97}
+.btn.quiet{background:var(--secondary);box-shadow:var(--shadow-quiet)}
+.btn.ink{background:#111113;box-shadow:none;min-height:40px;padding:0 20px;font-size:14px}
+.hero{justify-items:center;text-align:center;padding:96px 0 330px;gap:24px}
+.eyebrow{background:rgba(255,255,255,.6);border-radius:99px;padding:6px 16px;font-size:14px;font-weight:500}
+h1{font-size:clamp(41px,5.6vw,80px);line-height:1.02;letter-spacing:-.045em;max-width:10.5em}
+.hero p{text-wrap:balance;color:#414143;letter-spacing:-.015em}
+.stats{position:relative;padding:210px 0 96px;gap:16px;isolation:isolate}
+.stats::before{content:"";position:absolute;z-index:-1;inset:0 calc(50% - 50vw);background:var(--nightfall);border-radius:0 0 40px 40px}
+.stat{background:var(--glass-night);border:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);color:#fff;text-align:center;padding:36px 24px}
+.stat b{font-size:56px;line-height:1.1;letter-spacing:-.045em;font-variant-numeric:normal}.stat span{color:rgba(255,255,255,.78)}
+.two{padding:110px 0;gap:48px}
+h2{font-size:clamp(32px,3.2vw,46px);line-height:1.08}
+.two>.card:first-child{border:0;box-shadow:none;padding:0;gap:28px}
+.two>.card:first-child>div{display:grid;gap:10px}
+.item{border:0;box-shadow:0 0 0 1px rgba(29,29,31,.08);border-radius:18px;padding:18px 24px}
+.item strong{font-weight:500;letter-spacing:-.015em}.badge{font-weight:500}
+.two>.card:last-child{background:var(--tile);border:0;border-radius:24px;box-shadow:none;padding:32px;gap:16px}
+.two>.card:last-child h2{font-size:24px;letter-spacing:-.03em}.bar{background:#fff;--bar:var(--button-face)}
+label,.err{font-weight:500}.sheet{border:0;border-radius:var(--radius-panel);padding:32px}.sheet h2{font-size:24px;letter-spacing:-.03em}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:700px){nav a[aria-current]{display:none}.hero{padding:84px 0 250px}.sky{height:660px}.c1{left:-8%;top:330px;width:130px}.c2{right:-6%;top:74px;width:120px}.c3{top:440px}.stats{padding:290px 0 48px}.two{padding:72px 0}.item{padding:16px 18px}.two>.card:last-child{padding:22px}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+  <svg class="c1" viewBox="0 0 200 90"><path d="M24 84h150a22 22 0 0 0 4-43 34 34 0 0 0-50-22 44 44 0 0 0-78 18 24 24 0 0 0-26 47z"/></svg>
+  <svg class="c2" viewBox="0 0 200 90"><path d="M24 84h150a22 22 0 0 0 4-43 34 34 0 0 0-50-22 44 44 0 0 0-78 18 24 24 0 0 0-26 47z"/></svg>
+  <svg class="c3" viewBox="0 0 200 90"><path d="M24 84h150a22 22 0 0 0 4-43 34 34 0 0 0-50-22 44 44 0 0 0-78 18 24 24 0 0 0-26 47z"/></svg>
+</div>
+<div class="wrap">
+  <nav class="top"><span class="brand">Harbour Run Club</span><a href="#" aria-current="page">This week</a><a href="#">Routes</a><a href="#">Members</a><button class="btn ink">Join a run</button></nav>
+  <header class="hero">
+    <span class="eyebrow">Saturday, 6:30 am</span>
+    <h1>Ten kilometres before breakfast</h1>
+    <p>Meet at the ferry wharf. Two pace groups, one coffee stop, home by nine.</p>
+    <div class="row"><button class="btn">Save my spot</button><button class="btn quiet">See the route</button></div>
+  </header>
+  <section class="stats">
+    <div class="card stat"><span>Distance this month</span><b>84 km</b><span>12 km more than last month</span></div>
+    <div class="card stat"><span>Runs finished</span><b>9</b><span>Three to go</span></div>
+    <div class="card stat"><span>Average pace</span><b>5:12</b><span>Per kilometre</span></div>
+  </section>
+  <section class="two">
+    <div class="card"><h2>Coming up</h2><div>
+      <div class="item"><div><strong>Wharf loop</strong><span class="sub">Saturday, 10 km</span></div><span class="badge">You're in</span></div>
+      <div class="item"><div><strong>Hill repeats</strong><span class="sub">Tuesday, 6 km</span></div><span class="badge">4 spots</span></div>
+      <div class="item"><div><strong>Coast path</strong><span class="sub">Sunday, 16 km</span></div><span class="badge">Full</span></div>
+    </div></div>
+    <div class="card"><h2>Monthly goal</h2><div class="bar"><i></i></div><span class="sub">62% of the way to 135 km</span>
+      <label>Add a run<input placeholder="Distance in km"></label><span class="err">Enter a distance above zero.</span>
+      <button class="btn">Add run</button></div>
+  </section>
+  <section class="card sheet"><h2>Colours</h2><div class="swatches" data-extra="sky sky-soft peach cream dusk night"></div></section>
+</div>
+<script src="../../shared/preview.js"></script>
+</body>
+</html>

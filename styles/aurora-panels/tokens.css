@@ -1,0 +1,59 @@
+/* Aurora panels. Values measured from the Lighter template demo (lighter-template.webflow.io). */
+:root {
+  --background: #f4f4f5;
+  --page-background: var(--background);
+  --foreground: #09090b;
+  --card: #ffffff;
+  --card-foreground: #09090b;
+  --popover: #ffffff;
+  --popover-foreground: #09090b;
+  --primary: #09090b;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #09090b;
+  --muted: #f4f4f5;
+  --muted-foreground: #52525c;
+  --accent: #f4f4f5;
+  --accent-foreground: #09090b;
+  --destructive: #c81e4a;
+  --border: #e4e4e7;
+  --input: #d4d4d8;
+  --ring: #2559ed;
+  --chart-1: #2559ed;
+  --chart-2: #7457ff;
+  --chart-3: #d6339a;
+  --chart-4: #12c4dc;
+  --chart-5: #14106e;
+
+  --font-display: "Satoshi", "Plus Jakarta Sans", Arial, sans-serif;
+  --font-body: "Satoshi", "Plus Jakarta Sans", Arial, sans-serif;
+  --heading-weight: 500;
+  --heading-tracking: -0.03em;
+
+  --radius: 16px;
+  --radius-control: 999px;
+  --radius-card: 24px;
+  --radius-panel: 48px;
+
+  --shadow-card: none;
+  --shadow-button: 0 3px 0 #080808, 0 -1px 0 rgba(255, 255, 255, 0.3), 0 3px 2px rgba(0, 0, 0, 0.12), 0 7px 5px rgba(0, 0, 0, 0.13), 0 12px 10px rgba(0, 0, 0, 0.14);
+  --duration: 400ms;
+  --ease: ease;
+
+  /* Extras */
+  --body-copy: #52525c;
+  --night: #05051c;
+  --indigo: #1d1a8c;
+  --cyan: #12c9e0;
+  --lilac: #b98fe6;
+  --aurora:
+    radial-gradient(60% 120% at 0% 0%, #d3b4f2 0%, transparent 65%),
+    radial-gradient(85% 110% at 42% 0%, var(--cyan) 0%, transparent 78%),
+    radial-gradient(60% 80% at 100% 100%, #7d5bd6 0%, transparent 62%),
+    linear-gradient(200deg, #0b62bd 0%, var(--indigo) 48%, var(--night) 100%);
+  --button-face: radial-gradient(90% 120% at 50% 0%, #3f3f48 0%, #1c1c1f 55%, #09090b 100%);
+  --headline-fade: linear-gradient(#000 2%, #666);
+  --discount: linear-gradient(76deg, #7457ff, #2458ed 76%);
+  --glass: rgba(255, 255, 255, 0.6);
+  --shadow-tag: inset 0 0 12px #fff, 0 8px 24px rgba(131, 131, 131, 0.24);
+}

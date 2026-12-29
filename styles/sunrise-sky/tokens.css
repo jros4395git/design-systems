@@ -1,0 +1,59 @@
+/* Sunrise sky. Values measured from tryminmin.com. */
+:root {
+  --background: #ffffff;
+  --page-background: var(--background);
+  --foreground: #1d1d1f;
+  --card: #ffffff;
+  --card-foreground: #1d1d1f;
+  --popover: #ffffff;
+  --popover-foreground: #1d1d1f;
+  /* The button itself uses --button-face, a gradient that ends near this blue. */
+  --primary: #2b69e6;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #1d1d1f;
+  --muted: #f1f3f7;
+  --muted-foreground: #616163;
+  --accent: #eaf2fd;
+  --accent-foreground: #2459d6;
+  --destructive: #c8372d;
+  --border: #ededee;
+  --input: #d9dbe0;
+  --ring: #2f6ff0;
+  --chart-1: #2f6ff0;
+  --chart-2: #7cc4f6;
+  --chart-3: #f7a56b;
+  --chart-4: #2a4fa8;
+  --chart-5: #d2d5db;
+
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --heading-weight: 500;
+  --heading-tracking: -0.035em;
+
+  --radius: 12px;
+  --radius-control: 999px;
+  --radius-card: 20px;
+  --radius-panel: 28px;
+
+  --shadow-card: 0 0 0 1px rgba(29, 29, 31, 0.06), 0 24px 48px -24px rgba(20, 50, 110, 0.35);
+  --shadow-button: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 0 0 1px #2a63d8, 0 8px 20px -8px rgba(37, 99, 235, 0.6);
+  --duration: 150ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Extras */
+  --sky: #7cc4f6;
+  --sky-soft: #dcefff;
+  --peach: #fde6d3;
+  --cream: #fff4ea;
+  --dusk: #2a4fa8;
+  --night: #0d1128;
+  --sunrise: linear-gradient(#6fbcf4 0%, #93cdf6 16%, #c3e2f7 32%, #eee8e0 48%, #fde6d3 60%, #fff4ea 76%, #ffffff 92%);
+  --nightfall: linear-gradient(#ffffff 0%, #dcefff 8%, #8cc4f3 17%, #4f8fe2 27%, #3366c8 40%, #2a4fa8 55%, #1d3274 72%, #121a40 88%, #0d1128 100%);
+  --daybreak: linear-gradient(#ffffff 0%, #8fcbf5 10%, #a9d6f6 22%, #d6e8f3 38%, #f6ece3 52%, #fde6d3 62%, #fff4ea 80%, #ffffff 100%);
+  --tile: linear-gradient(#dcefff 0%, #fff4ea 100%);
+  --button-face: linear-gradient(#5b9bff 0%, #2f6ff0 100%);
+  --shadow-quiet: 0 0 0 1px rgba(29, 29, 31, 0.08), 0 6px 16px -10px rgba(20, 40, 80, 0.35);
+  --glass: rgba(255, 255, 255, 0.55);
+  --glass-night: rgba(255, 255, 255, 0.06);
+}
