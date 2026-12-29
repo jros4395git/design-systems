@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Design systems</title>
+<meta name="claude:search" content="A gallery of design systems, also called styles, looks or themes. Each one has a picture, a full live preview at computer or phone size, its colours, its fonts and a button that copies the words for using it in a project. Plain black and white page with large pictures.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#f4f4f4);--soft:light-dark(#595959,#b0b0b0);--line:light-dark(#d9d9d9,#3a3a3a);--stage:light-dark(#ececec,#1d1d1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+main{max-width:1400px;margin:auto;padding:28px clamp(16px,3vw,40px) 64px}
+h1,h2,p{margin:0}h1{font-size:clamp(32px,4vw,44px);font-weight:800;line-height:1.05;letter-spacing:-.02em}
+.intro{color:var(--soft);margin:8px 0 28px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:36px 24px}
+#grid a{color:inherit;text-decoration:none;display:block}
+#grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:10px;outline:1px solid var(--line);outline-offset:-1px;transition:translate .2s}
+#grid a:hover img{translate:0 -4px}
+h2{font-size:21px;font-weight:800;margin-top:14px;letter-spacing:-.01em}
+#grid p{color:var(--soft);font-size:15px;max-width:52ch}
+.dots{display:flex;margin-top:10px}.dots i{width:24px;height:24px;border-radius:50%;border:1px solid var(--line);margin-right:-6px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+button,.back{font:600 15px/1 "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+button[aria-pressed=true],button.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:24px}.bar .gap{flex:1}
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:24px}
+.about p{color:var(--soft);max-width:60ch;margin-top:8px}
+.about .main{white-space:nowrap}
+#stage{background:var(--stage);border-radius:12px;display:grid;place-items:center;height:min(78vh,860px);overflow:hidden}
+iframe{border:0;width:100%;height:100%;background:#fff;display:block}
+#stage.phone{padding:20px}#stage.phone iframe{width:375px;max-width:100%;border-radius:24px}
+#chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px;margin-top:24px}
+#chips button{display:block;padding:0;border:0;background:none;text-align:left;font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+#chips i{display:block;height:64px;border-radius:8px;border:1px solid var(--line);margin-bottom:6px}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}#sizes{display:none}#stage{height:74vh}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <section id="all">
+    <h1>Design systems</h1>
+    <p class="intro" id="count"></p>
+    <div id="grid"></div>
+  </section>
+  <section id="one" hidden>
+    <div class="bar"><a class="back" href="#all-styles">All styles</a><span class="gap"></span><button id="prev">Previous</button><button id="next">Next</button></div>
+    <div class="about">
+      <div><h1 id="title" tabindex="-1"></h1><p id="summary"></p></div>
+      <div><p id="good"></p><p id="fonts"></p></div>
+    </div>
+    <div class="bar"><button class="main" id="copy">Copy words to use it</button><span class="gap"></span><button id="mode" aria-pressed="false">Dark</button><span id="sizes" class="bar" style="margin:0"><button id="wide" aria-pressed="true">Computer</button><button id="phone" aria-pressed="false">Phone</button></span></div>
+    <div id="stage"><iframe id="live" title="Live preview"></iframe></div>
+    <div id="chips"></div>
+  </section>
+  <p id="said" role="status" class="intro"></p>
+</main>
+<script>
+{
+const styles = /*STYLES*/[]
+const $ = (id) => document.getElementById(id)
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
+let now = -1, dark = false
+
+$("count").textContent = `${styles.length} styles. Open one to see it live.`
+$("grid").innerHTML = styles.map((s) => `<a href="#${s.name}"><img src="shots/${s.name}.png" alt="${esc(s.title)} sample page" width="1200" height="900" loading="lazy"><h2>${esc(s.title)}</h2><p>${esc(s.summary)}</p><span class="dots" aria-hidden="true">${s.colours.slice(0, 8).map((c) => `<i style="background:${esc(c)}"></i>`).join("")}</span></a>`).join("")
+
+async function copy(text, button) {
+  const old = button.dataset.label ??= button.lastChild.textContent
+  try { await navigator.clipboard.writeText(text); button.lastChild.textContent = "Copied"; $("said").textContent = "" }
+  catch { $("said").textContent = `Copy this: ${text}` }
+  setTimeout(() => { button.lastChild.textContent = old }, 1400)
+}
+const load = () => { $("live").src = `styles/${styles[now].name}/preview${dark ? "-dark" : ""}.html`; $("mode").setAttribute("aria-pressed", dark) }
+function size(phone) { $("stage").classList.toggle("phone", phone); $("phone").setAttribute("aria-pressed", phone); $("wide").setAttribute("aria-pressed", !phone) }
+
+function route() {
+  now = styles.findIndex((s) => s.name === location.hash.slice(1))
+  $("all").hidden = now >= 0; $("one").hidden = now < 0; $("said").textContent = ""
+  if (now < 0) { $("live").removeAttribute("src"); return }
+  const s = styles[now]
+  dark = false
+  $("title").textContent = s.title; $("summary").textContent = s.summary
+  $("good").textContent = `Good for ${s.goodFor}.`; $("fonts").textContent = `Fonts: ${s.fonts}.`
+  $("mode").hidden = !s.dark
+  $("chips").innerHTML = s.colours.map((c) => `<button data-c="${esc(c)}" aria-label="Copy ${esc(c)}"><i style="background:${esc(c)}"></i><span>${esc(c)}</span></button>`).join("")
+  load(); scrollTo(0, 0); $("title").focus({ preventScroll: true })
+}
+const step = (n) => { location.hash = styles[(now + n + styles.length) % styles.length].name }
+$("prev").onclick = () => step(-1)
+$("next").onclick = () => step(1)
+$("mode").onclick = () => { dark = !dark; load() }
+$("wide").onclick = () => size(false)
+$("phone").onclick = () => size(true)
+$("copy").onclick = (e) => copy(`Build this using my ${styles[now].name} design system.`, e.currentTarget)
+$("chips").onclick = (e) => { const b = e.target.closest("button"); if (b) copy(b.dataset.c, b) }
+addEventListener("keydown", (e) => { if (now < 0) return; if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); if (e.key === "Escape") location.hash = "all-styles" })
+addEventListener("hashchange", route)
+route()
+}
+</script>
+</body>
+</html>
