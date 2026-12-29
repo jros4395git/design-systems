@@ -1,0 +1,62 @@
+/* Bright stationery. Values measured from nickwdkelly.com. */
+:root {
+  --background: #f3f5f7;
+  --page-background: var(--background);
+  --foreground: #151918;
+  --card: #ffffff;
+  --card-foreground: #151918;
+  --popover: #ffffff;
+  --popover-foreground: #151918;
+  --primary: #f2c735;
+  --primary-foreground: #151918;
+  --secondary: #f3f5f7;
+  --secondary-foreground: #151918;
+  --muted: #dfe5ea;
+  --muted-foreground: #596369;
+  --accent: #dfe6ff;
+  --accent-foreground: #151918;
+  /* The site's stamp red is #d8412f. Slightly darker here so small error text is readable. */
+  --destructive: #c93a29;
+  --border: #151918;
+  --input: #151918;
+  --ring: #151918;
+  --chart-1: #5b7df0;
+  --chart-2: #f05d4f;
+  --chart-3: #42a875;
+  --chart-4: #f2c735;
+  --chart-5: #26333b;
+
+  --font-display: "Cabinet Grotesk", "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Cabinet Grotesk", "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --heading-weight: 800;
+  --heading-tracking: -0.03em;
+
+  --radius: 8px;
+  --radius-control: 8px;
+  --radius-card: 0px;
+  --radius-panel: 0px;
+
+  --shadow-card: 6px 6px 0 #26333b;
+  --shadow-button: 6px 6px 0 #151918;
+  --duration: 160ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Extras */
+  --line: 2px solid #151918;
+  --line-soft: #c9d4dc;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-hand: "Nanum Pen Script", "Bradley Hand", cursive;
+  --body-copy: #3a4443;
+  --desk: #dfe5ea;
+  --steel: #dce2e6;
+  --shadow-ink: #26333b;
+  --red: #f05d4f;
+  --red-tint: #ffdcd7;
+  --blue: #5b7df0;
+  --blue-tint: #dfe6ff;
+  --green: #42a875;
+  --green-tint: #d9f0e3;
+  --yellow: #f2c735;
+  --yellow-tint: #fff0b8;
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
