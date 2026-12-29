@@ -1,0 +1,68 @@
+/* Blush and navy. Values from Life OS. */
+:root {
+  --background: #f8ecea;
+  --page-background: var(--background);
+  --foreground: #1e2140;
+  --card: #ffffff;
+  --card-foreground: #1e2140;
+  --popover: #ffffff;
+  --popover-foreground: #1e2140;
+  --primary: #2d3e92;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #1e2140;
+  --muted: #fcf1ef;
+  --muted-foreground: #7b7590;
+  --accent: #fcf1ef;
+  --accent-foreground: #1e2140;
+  --destructive: #d0435a;
+  --border: #f1dfdc;
+  --input: #f1dfdc;
+  --ring: #2d3e92;
+  /* Life OS has no chart colours of its own strength, so these are the darker tile inks. */
+  --chart-1: #2d3e92;
+  --chart-2: #c2445b;
+  --chart-3: #1e7a52;
+  --chart-4: #b4601c;
+  --chart-5: #8c6410;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --heading-weight: 700;
+  --heading-tracking: -0.025em;
+
+  --radius: 8px;
+  --radius-control: 999px;
+  --radius-card: 16px;
+  --radius-panel: 16px;
+
+  --shadow-card: 0 10px 30px -12px rgba(120, 60, 70, 0.18);
+  --shadow-button: 0 6px 16px -6px rgba(45, 62, 146, 0.55);
+  --duration: 150ms;
+  --ease: ease;
+
+  /* Extras */
+  --radius-row: 10px;
+  --shadow-quiet: 0 2px 10px -4px rgba(30, 33, 64, 0.18);
+  --shadow-popover: 0 18px 50px -12px rgba(30, 33, 64, 0.45);
+  --coral: #ee9aa5;
+  --success: #2f7d4a;
+  --tile-1: #fde2e4;
+  --tile-1-ink: #c2445b;
+  --tile-2: #e4e7fb;
+  --tile-2-ink: #2d3e92;
+  --tile-3: #daf2e7;
+  --tile-3-ink: #1e7a52;
+  --tile-4: #fde7d2;
+  --tile-4-ink: #b4601c;
+  --tile-5: #fbd5da;
+  --tile-5-ink: #a93a50;
+  --tile-6: #fdf0d3;
+  --tile-6-ink: #8c6410;
+  --tile-grad-1: linear-gradient(155deg, #fdeef0 0%, #f9d2d8 100%);
+  --tile-grad-2: linear-gradient(155deg, #eef0fd 0%, #d3d9f7 100%);
+  --tile-grad-3: linear-gradient(155deg, #e9f8f1 0%, #c7ecdb 100%);
+  --tile-grad-4: linear-gradient(155deg, #fff2e4 0%, #f9d6b2 100%);
+  --tile-grad-5: linear-gradient(155deg, #fde6e9 0%, #f5bfc8 100%);
+  --tile-grad-6: linear-gradient(155deg, #fff8e6 0%, #f8e2ab 100%);
+}

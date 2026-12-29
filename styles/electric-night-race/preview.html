@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Electric night race</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800;900&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="../../shared/preview.css">
+<link rel="stylesheet" href="tokens.css">
+<style>
+:root{--bar:var(--gradient-sunset)}
+.card{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+h1{text-transform:uppercase;font-weight:900;line-height:.95}
+h1 em{font-style:normal;background:var(--gradient-title);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{justify-items:center;text-align:center}
+.eyebrow{padding:8px 16px;border-radius:999px;background:var(--secondary);border:1px solid var(--border);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.stats{position:relative;isolation:isolate}
+.stats::before{content:"";position:absolute;z-index:-1;left:50%;top:50%;width:440px;height:300px;translate:-50% -50%;border-radius:50%;background:var(--gradient-orb);filter:blur(28px);animation:pulse 2.4s ease-in-out infinite}
+.stat:nth-child(2){background:rgba(140,10,90,.5);text-shadow:0 2px 18px rgba(120,20,60,.5)}
+.stat b{font-weight:900}.stat:nth-child(2) span{color:#fff}
+.item:first-child .badge{background:var(--gradient-sunset);color:var(--dark-ink);font-weight:700}
+.btn{transition:transform var(--duration) ease}.btn:hover{transform:translateY(-1px)}.btn:active{transform:scale(.97)}
+@keyframes pulse{0%,100%{opacity:.85;scale:1}50%{opacity:1;scale:1.08}}
+@media(prefers-reduced-motion:reduce){.stats::before{animation:none}.btn{transition:none}}
+@media(max-width:700px){.stats::before{width:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><span class="brand">Harbour Run Club</span><a href="#" aria-current="page">This week</a><a href="#">Routes</a><a href="#">Members</a><button class="btn">Join a run</button></nav>
+  <header class="hero">
+    <span class="eyebrow">Saturday, 6:30 am</span>
+    <h1>Ten kilometres before <em>breakfast</em></h1>
+    <p>Meet at the ferry wharf. Two pace groups, one coffee stop, home by nine.</p>
+    <div class="row"><button class="btn">Save my spot</button><button class="btn quiet">See the route</button></div>
+  </header>
+  <section class="stats">
+    <div class="card stat"><span>Distance this month</span><b>84 km</b><span>12 km more than last month</span></div>
+    <div class="card stat"><span>Runs finished</span><b>9</b><span>Three to go</span></div>
+    <div class="card stat"><span>Average pace</span><b>5:12</b><span>Per kilometre</span></div>
+  </section>
+  <section class="two">
+    <div class="card"><h2>Coming up</h2><div>
+      <div class="item"><div><strong>Wharf loop</strong><span class="sub">Saturday, 10 km</span></div><span class="badge">You're in</span></div>
+      <div class="item"><div><strong>Hill repeats</strong><span class="sub">Tuesday, 6 km</span></div><span class="badge">4 spots</span></div>
+      <div class="item"><div><strong>Coast path</strong><span class="sub">Sunday, 16 km</span></div><span class="badge">Full</span></div>
+    </div></div>
+    <div class="card"><h2>Monthly goal</h2><div class="bar"><i></i></div><span class="sub">62% of the way to 135 km</span>
+      <label>Add a run<input placeholder="Distance in km"></label><span class="err">Enter a distance above zero.</span>
+      <button class="btn">Add run</button></div>
+  </section>
+  <section class="card sheet"><h2>Colours</h2><div class="swatches" data-extra="gradient-sunset gradient-magenta gradient-orb"></div></section>
+</div>
+<script src="../../shared/preview.js"></script>
+</body>
+</html>

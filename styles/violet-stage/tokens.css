@@ -1,0 +1,74 @@
+/* Violet stage. Values from Tallee. */
+:root {
+  --background: #f1eef6;
+  --page-background: var(--background);
+  --foreground: #1e0a4d;
+  --card: #ffffff;
+  --card-foreground: #1e0a4d;
+  --popover: #ffffff;
+  --popover-foreground: #1e0a4d;
+  --primary: #3514ad;
+  --primary-foreground: #ffffff;
+  --secondary: #e3ddf0;
+  --secondary-foreground: #1e0a4d;
+  --muted: #e6e1f1;
+  --muted-foreground: #5a4b80;
+  --accent: #e9e4f5;
+  --accent-foreground: #1e0a4d;
+  --destructive: #c01f4d;
+  --border: #dcd5ea;
+  --input: #cbc1e0;
+  --ring: #6a4be0;
+  --chart-1: #ff6b57;
+  --chart-2: #ffb224;
+  --chart-3: #5cc8ff;
+  --chart-4: #ffdcd0;
+  --chart-5: #5b4b8a;
+
+  --font-display: "Gabarito", "Figtree", ui-sans-serif, sans-serif;
+  --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --heading-weight: 600;
+  --heading-tracking: -0.01em;
+
+  --radius: 0.875rem;
+  --radius-control: 999px;
+  --radius-card: 1.225rem;
+  --radius-panel: 1.925rem;
+
+  --shadow-card: none;
+  --shadow-button: none;
+  --duration: 150ms;
+  --ease: ease-out;
+
+  /* Extras. The stage keeps its colours in light and dark. */
+  --ink: #1e0a4d;
+  --stage: #3514ad;
+  --stage-foreground: #ffffff;
+  --stage-muted: #cfc4f7;
+  --stage-strip: #1e0a4d;
+  --positive: #0e8f6e;
+  --negative: #d42e6b;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #120630;
+  --foreground: #f4f0ff;
+  --card: #21114d;
+  --card-foreground: #f4f0ff;
+  --popover: #2a1760;
+  --popover-foreground: #f4f0ff;
+  --primary: #ffb224;
+  --primary-foreground: #1e0a4d;
+  --secondary: #2f1c66;
+  --secondary-foreground: #f4f0ff;
+  --muted: #35226e;
+  --muted-foreground: #b9add9;
+  --accent: #35226e;
+  --accent-foreground: #f4f0ff;
+  --destructive: #ff7d9c;
+  --border: #37256d;
+  --input: #4b3789;
+  --ring: #ffb224;
+  --stage-strip: #1b0a4a;
+}

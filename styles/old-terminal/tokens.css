@@ -1,0 +1,43 @@
+/* Old terminal. Values from Race to 1K's first design. */
+:root {
+  --background: #f1efe9;
+  --page-background: var(--background);
+  --foreground: #193d38;
+  --card: #f1efe9;
+  --card-foreground: #193d38;
+  --popover: #f1efe9;
+  --popover-foreground: #193d38;
+  --primary: #f1efe9;
+  --primary-foreground: #193d38;
+  --secondary: #f1efe9;
+  --secondary-foreground: #193d38;
+  --muted: #f1efe9;
+  --muted-foreground: #52736d;
+  --accent: #f1efe9;
+  --accent-foreground: #193d38;
+  /* Two inks only: errors use words and a "! " prefix, not red. */
+  --destructive: #193d38;
+  --border: #151515;
+  --input: #151515;
+  --ring: #193d38;
+  --chart-1: #193d38;
+  --chart-2: #52736d;
+  --chart-3: #193d38;
+  --chart-4: #52736d;
+  --chart-5: #193d38;
+
+  --font-display: "EB Garamond", Garamond, Georgia, serif;
+  --font-body: "EB Garamond", Garamond, Georgia, serif;
+  --heading-weight: 500;
+  --heading-tracking: 0;
+
+  --radius: 8px;
+  --radius-control: 8px;
+  --radius-card: 8px;
+  --radius-panel: 8px;
+
+  --shadow-card: none;
+  --shadow-button: none;
+  --duration: 180ms;
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
+}

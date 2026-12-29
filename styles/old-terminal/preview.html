@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Old terminal</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="../../shared/preview.css">
+<link rel="stylesheet" href="tokens.css">
+<style>
+body{font-size:18px}
+nav{border-bottom:1px dashed var(--border);padding-bottom:16px}
+.brand::before{content:"> "}
+nav a::before{content:"["}nav a::after{content:"]"}
+.btn{border-color:var(--border);font-weight:500;font-size:17px}.btn::before{content:"$ "}
+.btn.quiet{color:var(--muted-foreground)}
+.btn:hover{text-decoration:underline;text-underline-offset:4px}
+h1::after{content:"_";animation:blink 1s step-end infinite}
+h2::before{content:"## ";color:var(--muted-foreground)}
+.badge{border:1px solid var(--border);text-transform:lowercase;font-weight:400;font-size:14px}
+.item{border-top:1px dashed var(--border)}
+.eyebrow{font-weight:400;font-size:16px}
+label,.err,nav a[aria-current],.item strong{font-weight:500}
+.err::before{content:"! "}
+.sub,.stat span,label,.err{font-size:16px}.swatch{font-size:14px}
+input{font-size:18px}
+.bar{border:1px solid var(--border);border-radius:8px;height:14px}.bar i{background:var(--foreground);border-radius:0}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){h1::after{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><span class="brand">Harbour Run Club</span><a href="#" aria-current="page">This week</a><a href="#">Routes</a><a href="#">Members</a><button class="btn">Join a run</button></nav>
+  <header class="hero">
+    <span class="eyebrow">Saturday, 6:30 am</span>
+    <h1>Ten kilometres before breakfast</h1>
+    <p>Meet at the ferry wharf. Two pace groups, one coffee stop, home by nine.</p>
+    <div class="row"><button class="btn">Save my spot</button><button class="btn quiet">See the route</button></div>
+  </header>
+  <section class="stats">
+    <div class="card stat"><span>Distance this month</span><b>84 km</b><span>12 km more than last month</span></div>
+    <div class="card stat"><span>Runs finished</span><b>9</b><span>Three to go</span></div>
+    <div class="card stat"><span>Average pace</span><b>5:12</b><span>Per kilometre</span></div>
+  </section>
+  <section class="two">
+    <div class="card"><h2>Coming up</h2><div>
+      <div class="item"><div><strong>Wharf loop</strong><span class="sub">Saturday, 10 km</span></div><span class="badge">You're in</span></div>
+      <div class="item"><div><strong>Hill repeats</strong><span class="sub">Tuesday, 6 km</span></div><span class="badge">4 spots</span></div>
+      <div class="item"><div><strong>Coast path</strong><span class="sub">Sunday, 16 km</span></div><span class="badge">Full</span></div>
+    </div></div>
+    <div class="card"><h2>Monthly goal</h2><div class="bar"><i></i></div><span class="sub">62% of the way to 135 km</span>
+      <label>Add a run<input placeholder="Distance in km"></label><span class="err">Enter a distance above zero.</span>
+      <button class="btn">Add run</button></div>
+  </section>
+  <section class="card sheet"><h2>Colours</h2><div class="swatches" data-extra=""></div></section>
+</div>
+<script src="../../shared/preview.js"></script>
+</body>
+</html>

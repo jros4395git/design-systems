@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Violet stage</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Gabarito:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../shared/preview.css">
+<link rel="stylesheet" href="tokens.css">
+<style>
+:root{--bar:var(--chart-1)}
+.hero{background:var(--stage);color:var(--stage-foreground);border-radius:var(--radius-panel);padding:clamp(24px,5vw,52px);padding-bottom:clamp(140px,20vw,200px);overflow:hidden;isolation:isolate}
+.hero p,.eyebrow{color:var(--stage-muted)}
+.hero .btn{background:#fff;color:var(--ink)}.hero .btn.quiet{background:transparent;color:#fff;border-color:var(--stage-muted)}
+.hero svg{position:absolute;inset:auto 0 0;width:100%;height:clamp(120px,18vw,180px);z-index:-1}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><span class="brand">Harbour Run Club</span><a href="#" aria-current="page">This week</a><a href="#">Routes</a><a href="#">Members</a><button class="btn">Join a run</button></nav>
+  <header class="hero">
+    <span class="eyebrow">Saturday, 6:30 am</span>
+    <h1>Ten kilometres before breakfast</h1>
+    <p>Meet at the ferry wharf. Two pace groups, one coffee stop, home by nine.</p>
+    <div class="row"><button class="btn">Save my spot</button><button class="btn quiet">See the route</button></div>
+    <svg viewBox="0 0 1000 180" preserveAspectRatio="none" aria-hidden="true"><g stroke="#3514ad" stroke-width="2"><path fill="#5cc8ff" d="M0 150C300 140 650 90 1000 0V180H0Z"/><path fill="#ffb224" d="M0 160C300 152 650 115 1000 50V180H0Z"/><path fill="#ff6b57" d="M0 168C300 164 650 145 1000 105V180H0Z"/></g></svg>
+  </header>
+  <section class="stats">
+    <div class="card stat"><span>Distance this month</span><b>84 km</b><span>12 km more than last month</span></div>
+    <div class="card stat"><span>Runs finished</span><b>9</b><span>Three to go</span></div>
+    <div class="card stat"><span>Average pace</span><b>5:12</b><span>Per kilometre</span></div>
+  </section>
+  <section class="two">
+    <div class="card"><h2>Coming up</h2><div>
+      <div class="item"><div><strong>Wharf loop</strong><span class="sub">Saturday, 10 km</span></div><span class="badge">You're in</span></div>
+      <div class="item"><div><strong>Hill repeats</strong><span class="sub">Tuesday, 6 km</span></div><span class="badge">4 spots</span></div>
+      <div class="item"><div><strong>Coast path</strong><span class="sub">Sunday, 16 km</span></div><span class="badge">Full</span></div>
+    </div></div>
+    <div class="card"><h2>Monthly goal</h2><div class="bar"><i></i></div><span class="sub">62% of the way to 135 km</span>
+      <label>Add a run<input placeholder="Distance in km"></label><span class="err">Enter a distance above zero.</span>
+      <button class="btn">Add run</button></div>
+  </section>
+  <section class="card sheet"><h2>Colours</h2><div class="swatches" data-extra="stage stage-muted stage-strip positive negative"></div></section>
+</div>
+<script src="../../shared/preview.js"></script>
+</body>
+</html>
