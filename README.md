@@ -23,6 +23,9 @@ Joe's library of looks. Pick one by name and any new project can start with it.
 - "Add the look of [project] to my design systems"
 - "Build this using [style name]"
 
+## Use it from another Claude account
+`skill/design-systems/` is a skill that reads this repo live, so new styles appear without reinstalling it. Zip that folder and upload it in the other account's skill settings. That account needs to be able to read this repo.
+
 ## What's in a style
 | File | What it holds |
 |---|---|
