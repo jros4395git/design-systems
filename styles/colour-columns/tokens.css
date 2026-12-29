@@ -1,0 +1,55 @@
+/* colour-columns. Keep every name below: any style must fit any app. Extras are at the end. */
+:root {
+  --background: #fffaf0;
+  --page-background: var(--background);
+  --foreground: #000000;
+  --card: #ffffff;
+  --card-foreground: #000000;
+  --popover: #ffffff;
+  --popover-foreground: #000000;
+  --primary: #000000;
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #000000;
+  --muted: #f3e1ba;
+  --muted-foreground: #5f5f5f;
+  --accent: #d2c5f5;
+  --accent-foreground: #000000;
+  --destructive: #a3201a;
+  --border: #f0e6d3;
+  --input: #d5d5d5;
+  --ring: #4646ee;
+  --chart-1: #f65d1a;
+  --chart-2: #2d5303;
+  --chart-3: #c3aaf5;
+  --chart-4: #4646ee;
+  --chart-5: #eade8a;
+
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-body: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif;
+  --heading-weight: 400;
+  --heading-tracking: 0;
+
+  --radius: 10px;
+  --radius-control: 5px 20px;
+  --radius-card: 10px;
+  --radius-panel: 50px;
+
+  --shadow-card: 0 0 10px rgba(0, 0, 0, 0.07);
+  --shadow-button: none;
+  --duration: 300ms;
+  --ease: ease;
+
+  /* Extras */
+  --radius-column: 50px 0 0;
+  --radius-input: 30px;
+  --column-peach: #f5c1a3;
+  --column-green: #2d5303;
+  --column-lavender: #c3aaf5;
+  --column-orange: #f65d1a;
+  --column-straw: #eade8a;
+  --panel-peach: #ffd5bc;
+  --panel-sand: #f3e1ba;
+  --panel-navy: #023057;
+  --panel-wine: #410016;
+}
